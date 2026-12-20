@@ -64,14 +64,14 @@ export async function CtaBand({ title, body, waText }: { title?: string; body?: 
   );
 }
 
+/** Light page hero (white, dominant). Brand emphasis uses lime highlight with forest text for contrast. */
 export function PageHero({ eyebrow, title, children }: { eyebrow: string; title: React.ReactNode; children?: React.ReactNode }) {
   return (
-    <section className="relative overflow-hidden bg-forest text-white">
-      <div className="grid-dots absolute inset-0 opacity-60" aria-hidden />
-      <div className="container-shell relative py-20 sm:py-24">
-        <p className="text-[11px] font-bold uppercase tracking-[.2em] text-lime">{eyebrow}</p>
+    <section className="border-b border-line bg-bg text-fg">
+      <div className="container-shell py-20 sm:py-24">
+        <p className="eyebrow">{eyebrow}</p>
         <h1 className="mt-5 max-w-3xl text-4xl font-semibold leading-[1.05] tracking-[-.04em] sm:text-6xl">{title}</h1>
-        {children && <div className="mt-6 max-w-2xl text-base leading-8 text-white/70">{children}</div>}
+        {children && <div className="mt-6 max-w-2xl text-base leading-8 text-muted">{children}</div>}
       </div>
     </section>
   );

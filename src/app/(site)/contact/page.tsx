@@ -27,7 +27,7 @@ export default async function ContactPage({ searchParams }: { searchParams: SP }
   const icons = [Clock, ShieldCheck, Mail];
   return (
     <>
-      <PageHero eyebrow={T.eyebrow} title={<>{T.title1} <span className="text-lime">{T.title2}</span></>}>{T.intro}</PageHero>
+      <PageHero eyebrow={T.eyebrow} title={<>{T.title1} <span className="highlight-lime">{T.title2}</span></>}>{T.intro}</PageHero>
       <section className="section-pad">
         <div className="container-shell grid gap-10 lg:grid-cols-[.7fr_1.3fr]">
           <aside className="grid gap-4 self-start">

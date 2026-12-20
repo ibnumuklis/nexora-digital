@@ -37,7 +37,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: SP 
 
   return (
     <>
-      <PageHero eyebrow={T.eyebrow} title={<>{T.title1} <span className="text-lime">{T.title2}</span></>}>{T.intro}</PageHero>
+      <PageHero eyebrow={T.eyebrow} title={<>{T.title1} <span className="highlight-lime">{T.title2}</span></>}>{T.intro}</PageHero>
       <section className="section-pad pt-12">
         <div className="container-shell">
           {all.length > 0 && (

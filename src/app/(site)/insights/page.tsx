@@ -17,7 +17,7 @@ export default async function InsightsPage() {
   const T = t.insights;
   return (
     <>
-      <PageHero eyebrow={T.eyebrow} title={<>{T.title1} <span className="text-lime">{T.title2}</span></>}>{T.intro}</PageHero>
+      <PageHero eyebrow={T.eyebrow} title={<>{T.title1} <span className="highlight-lime">{T.title2}</span></>}>{T.intro}</PageHero>
       <section className="section-pad">
         <div className="container-shell">
           {articles.length ? (

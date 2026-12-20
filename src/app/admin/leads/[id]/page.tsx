@@ -44,7 +44,7 @@ export default async function LeadDetail({ params }: { params: Promise<{ id: str
               <div><dt className="text-muted">Product interest</dt><dd className="mt-1">{(l.product as { name: string } | null)?.name ?? l.interest_label ?? '—'}</dd></div>
               <div><dt className="text-muted">Privacy consent</dt><dd className="mt-1">{l.privacy_consent ? `Yes · ${fmtDate(l.privacy_consented_at, true)}` : 'No'}</dd></div>
             </dl>
-            {l.need_description && <p className="mt-5 whitespace-pre-line rounded-2xl bg-surface-2/60 p-4 text-sm leading-6">{l.need_description}</p>}
+            {l.need_description && <p className="mt-5 whitespace-pre-line rounded-2xl bg-soft p-4 text-sm leading-6">{l.need_description}</p>}
             <p className="mt-4 text-xs text-muted">Outbound email/WhatsApp is not automated. Contact the lead with your own tools, then log the activity here{!l.consent_marketing && ' — do not add this contact to marketing campaigns'}.</p>
           </section>
 

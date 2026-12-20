@@ -18,7 +18,7 @@ export default async function PricingPage() {
   const priced = products.filter((p) => p.pricing.length > 0);
   return (
     <>
-      <PageHero eyebrow={T.eyebrow} title={<>{T.title1} <span className="text-lime">{T.title2}</span></>}>{T.intro}</PageHero>
+      <PageHero eyebrow={T.eyebrow} title={<>{T.title1} <span className="highlight-lime">{T.title2}</span></>}>{T.intro}</PageHero>
 
       <section className="section-pad">
         <div className="container-shell">
@@ -66,9 +66,11 @@ export default async function PricingPage() {
           <h2 className="section-title mt-20">{T.tiersTitle}</h2>
           <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
             {PACKAGE_TIER_KEYS.map((k) => (
-              <div key={k} className={`card flex flex-col p-7 ${k === 'professional' ? 'border-accent ring-1 ring-accent/40' : ''}`}>
+              <div key={k} className={`card relative flex flex-col p-7 ${k === 'professional' ? 'border-accent ring-1 ring-accent/40' : ''}`}>
+                {k === 'professional' && <span className="absolute -top-3 left-7 rounded-full bg-forest px-3 py-1 text-[11px] font-semibold text-white">{T.recommended}</span>}
                 <h3 className="text-xl font-semibold">{TIER_NAMES[k]}</h3>
-                <p className="mt-3 flex-1 text-sm leading-6 text-muted">{t.sections.tiers[k]}</p>
+                <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-accent">{T.suitableFor}</p>
+                <p className="mt-2 flex-1 text-sm leading-6 text-muted">{t.sections.tiers[k]}</p>
                 <WhatsAppLink text={fmt(t.wa.tier, { tier: TIER_NAMES[k], product: 'NEXORA' })} label={`tier_card_${k}`} className="mt-6 inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-line text-sm font-semibold hover:border-accent hover:text-accent">
                   <WhatsAppIcon size={15} /> {t.common.whatsapp}
                 </WhatsAppLink>
@@ -80,7 +82,7 @@ export default async function PricingPage() {
           </ul>
         </div>
       </section>
-      <section className="bg-surface-2/60 py-24"><div className="container-shell"><p className="eyebrow">{T.modelsEyebrow}</p><h2 className="section-title mt-4 mb-10">{T.modelsTitle}</h2><EngagementGrid /></div></section>
+      <section className="bg-soft py-24"><div className="container-shell"><p className="eyebrow">{T.modelsEyebrow}</p><h2 className="section-title mt-4 mb-10">{T.modelsTitle}</h2><EngagementGrid /></div></section>
       <CtaBand title={T.ctaTitle} />
     </>
   );

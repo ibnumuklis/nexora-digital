@@ -47,6 +47,15 @@ export const en: Dict = {
     start: 'Start a conversation',
   },
   home: {
+    proof: { products: 'Active products', categories: 'Categories', location: 'Based in Makassar' },
+    faqEyebrow: 'FAQ',
+    faqTitle: 'Frequently asked questions',
+    faq: [
+      { q: 'Are the prices shown final?', a: 'Prices are shown as "starting from" in Rupiah and can change with scope. The written quotation is the final reference.' },
+      { q: 'Can I try a product before buying?', a: 'Some products offer a time-limited demo with sample data. The demo is not connected to production data.' },
+      { q: 'How is my business data protected?', a: 'Data access is limited per user and explained in full on the privacy and terms pages.' },
+      { q: 'Can you build a custom application?', a: 'Yes. Custom development is shaped around your workflow, starting with a consultation and a written quotation.' },
+    ],
     heroEyebrow: 'Technology & Product Studio · Makassar',
     heroTitle1: 'Build. Innovate.',
     heroTitle2: 'Transform.',
@@ -199,6 +208,8 @@ export const en: Dict = {
   pricing: {
     metaTitle: 'Pricing & engagement models',
     metaDescription: 'Starting prices per product in Indonesian Rupiah: Starter, Professional, Enterprise and Custom packages. SaaS, license, custom development, maintenance and white-label.',
+    recommended: 'Recommended',
+    suitableFor: 'Best for',
     eyebrow: 'Pricing',
     title1: 'Clear prices,',
     title2: 'affordable starting points.',

@@ -14,7 +14,7 @@ export default async function PartnersPage() {
   const T = t.partners;
   return (
     <>
-      <PageHero eyebrow={T.eyebrow} title={<>{T.title1} <span className="text-lime">{T.title2}</span></>}>
+      <PageHero eyebrow={T.eyebrow} title={<>{T.title1} <span className="highlight-lime">{T.title2}</span></>}>
         <p>{T.intro}</p>
         <div className="mt-8"><WhatsAppButton text={t.wa.partner} label="partner_hero" /></div>
       </PageHero>

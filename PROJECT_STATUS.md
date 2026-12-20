@@ -2,7 +2,7 @@
 
 **Brand:** NEXORA DIGITAL — Technology & Product Studio · *Build. Innovate. Transform.*
 **Owner:** Ibnu Muklis · **Repo:** `ibnumuklis/nexora-digital` · **Supabase:** `nexora-digital` (`ijkazeukjooauwsvwtiq`, Tokyo, Free Plan)
-**Updated:** 2026-11-22 · **Release:** `main` (PR #1 merged) · **Live (interim):** https://nexora-digital-jet.vercel.app — Vercel Hobby, functions in `hnd1` (Tokyo, next to Supabase)
+**Updated:** 2026-12-20 (redesign di branch; release `main` tetap 1.2.0) · **Release:** `main` (PR #1 merged) · **Live (interim):** https://nexora-digital-jet.vercel.app — Vercel Hobby, functions in `hnd1` (Tokyo, next to Supabase)
 
 ## Current truth
 The application is functionally complete for every module in the brief and passes lint, typecheck, 58 unit tests, production build, 18 browser E2E tests and a ~60-assertion RLS/RPC suite on the live database. Owner approved release on 2026-11-22; the site is **public on Vercel** with provisional product content, official logos and final legal texts (sole proprietorship, Makassar). Verified live: home, products, demo session start/end with watermark and server timer, admin redirect to staff sign-in. Remaining owner-only steps are listed below. Evidence: `docs/audit/ACCEPTANCE_REPORT.md`.
@@ -24,6 +24,13 @@ The application is functionally complete for every module in the brief and passe
 | 6 Content Studio | ✅ PNG/JPG/MP4 verified; MP4 worker runs on GitHub Actions (free) | Add worker secrets; optional AI provider |
 | 7 Analytics & recommendations | ✅ Built & tested | Real traffic |
 | 8 Production | ✅ Interim live on Vercel; ops workflow (render, cleanup, uptime) | Supabase Auth URLs, SMTP, GitHub secrets, own domain later |
+
+## Redesign visual gaya qontak (2026-12-20, branch `claude/nexora-visual-redesign`)
+- Disetujui owner: token warna, komponen, dan implementasi bertahap. **Belum dimerge ke `main` dan belum dideploy.**
+- Hasil: header putih, beranda dan judul halaman terang dengan sorotan lime, strip bukti (data nyata), FAQ, badge dan label "Cocok untuk" pada harga.
+- Verifikasi: lint, typecheck, 58 unit test, `next build`, E2E publik dan responsif (12 test). Tes axe kini memakai reduced motion (lihat CHANGELOG 1.3.0).
+- Catatan: di lingkungan sandbox katalog tidak terbaca, sehingga halaman produk dan demo perlu dicek ulang dengan data live sebelum merge.
+- Belum diverifikasi: detail produk dengan screenshot live, halaman Demo dengan iframe, dan mobile menu di perangkat nyata.
 
 ## Lokalisasi Indonesia (2026-11-25)
 - Situs publik berbahasa Indonesia secara default, toggle EN tersedia (ADR-009). Admin tetap Inggris.

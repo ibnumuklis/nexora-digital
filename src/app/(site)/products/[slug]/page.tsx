@@ -113,7 +113,7 @@ export default async function ProductDetail({ params }: { params: P }) {
               </div>
             )}
 
-            <p className="mt-12 rounded-2xl bg-surface-2/60 p-4 text-xs leading-6 text-muted">{D.disclaimer} <Link href={`/contact?type=consultation&product=${p.slug}`} className="font-semibold text-accent">{D.disclaimerLink}</Link> {D.disclaimerEnd}</p>
+            <p className="mt-12 rounded-2xl bg-soft p-4 text-xs leading-6 text-muted">{D.disclaimer} <Link href={`/contact?type=consultation&product=${p.slug}`} className="font-semibold text-accent">{D.disclaimerLink}</Link> {D.disclaimerEnd}</p>
 
             {faq.length > 0 && (
               <div className="mt-12"><h2 className="text-2xl font-semibold">{D.faq}</h2>
@@ -163,7 +163,7 @@ export default async function ProductDetail({ params }: { params: P }) {
       </section>
 
       {related.length > 0 && (
-        <section className="bg-surface-2/60 py-20"><div className="container-shell">
+        <section className="bg-soft py-20"><div className="container-shell">
           <h2 className="text-2xl font-semibold">{D.related}</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">{related.map((r) => <ProductCard key={r.id} product={r} />)}</div>
         </div></section>

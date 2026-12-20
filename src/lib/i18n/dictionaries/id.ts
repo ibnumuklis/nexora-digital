@@ -45,6 +45,15 @@ export const id = {
     start: 'Mulai diskusi',
   },
   home: {
+    proof: { products: 'Produk aktif', categories: 'Kategori', location: 'Berbasis di Makassar' },
+    faqEyebrow: 'FAQ',
+    faqTitle: 'Pertanyaan yang sering ditanyakan',
+    faq: [
+      { q: 'Apakah harga yang tampil sudah final?', a: 'Harga tampil sebagai "mulai dari" dalam Rupiah dan dapat berubah sesuai cakupan. Penawaran tertulis menjadi acuan final.' },
+      { q: 'Apakah bisa mencoba produk sebelum membeli?', a: 'Sebagian produk menyediakan demo terbatas waktu dengan data contoh. Demo tidak terhubung ke data produksi.' },
+      { q: 'Bagaimana data usaha saya dilindungi?', a: 'Akses data dibatasi per pengguna dan dijelaskan lengkap di halaman privasi dan ketentuan layanan.' },
+      { q: 'Bisa dibuatkan aplikasi khusus?', a: 'Bisa. Layanan custom development disesuaikan dengan alur kerja Anda, dimulai dari konsultasi dan penawaran tertulis.' },
+    ],
     heroEyebrow: 'Technology & Product Studio · Makassar',
     heroTitle1: 'Sistem digital yang membuat usaha Anda',
     heroTitle2: 'lebih rapi & bertumbuh.',
@@ -197,6 +206,8 @@ export const id = {
   pricing: {
     metaTitle: 'Harga & model kerja sama',
     metaDescription: 'Harga mulai dari per produk dalam Rupiah: paket Starter, Professional, Enterprise dan Custom. Langganan, lisensi, aplikasi khusus, maintenance dan white-label.',
+    recommended: 'Rekomendasi',
+    suitableFor: 'Cocok untuk',
     eyebrow: 'Harga',
     title1: 'Harga jelas,',
     title2: 'mulai dari yang terjangkau.',
