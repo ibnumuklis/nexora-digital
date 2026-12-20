@@ -127,6 +127,8 @@ test.describe('public website', () => {
   });
 
   test('key pages have no serious accessibility violations (axe)', async ({ page }) => {
+    // Reduced motion turns off the fade-in so axe measures final colours, not mid-animation opacity.
+    await page.emulateMedia({ reducedMotion: 'reduce' });
     for (const path of ['/', '/products', '/contact', '/pricing', '/auth/login']) {
       await page.goto(path);
       const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).exclude('[role="dialog"]').analyze();
