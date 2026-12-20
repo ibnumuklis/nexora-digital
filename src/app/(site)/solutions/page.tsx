@@ -19,7 +19,7 @@ export default async function SolutionsPage() {
   const T = t.solutions;
   return (
     <>
-      <PageHero eyebrow={T.eyebrow} title={<>{T.title1} <span className="text-lime">{T.title2}</span></>}>{T.intro}</PageHero>
+      <PageHero eyebrow={T.eyebrow} title={<>{T.title1} <span className="highlight-lime">{T.title2}</span></>}>{T.intro}</PageHero>
       <section className="section-pad">
         <div className="container-shell grid gap-6 lg:grid-cols-2">
           {T.industries.map((ind) => {

@@ -17,6 +17,7 @@ const config: Config = {
         mist: '#E8ECE9',
         // Semantic, theme-aware tokens
         bg: v('bg'),
+        soft: v('soft'),
         surface: v('surface'),
         'surface-2': v('surface-2'),
         fg: v('fg'),

@@ -19,7 +19,7 @@ export default async function DemoPage({ params }: { params: Promise<{ slug: str
   const [product, { t }] = await Promise.all([getPublishedProduct(slug), getI18n()]);
   if (!product) notFound();
   return (
-    <div className="min-h-[75vh] bg-surface-2/60 py-10">
+    <div className="min-h-[75vh] bg-soft py-10">
       <div className="container-shell">
         <Link href={`/products/${product.slug}`} className="inline-flex items-center gap-2 text-xs font-semibold hover:text-accent"><ArrowLeft size={14} aria-hidden /> {fmt(t.demo.back, { product: product.name })}</Link>
         <div className="mt-6">

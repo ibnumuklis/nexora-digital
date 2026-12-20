@@ -41,7 +41,7 @@ export default async function QuoteDetail({ params }: { params: Promise<{ id: st
               <div><dt className="text-muted">Budget</dt><dd>{q.budget_range ?? '—'}</dd></div>
               <div><dt className="text-muted">Timeline</dt><dd>{q.timeline ?? '—'}</dd></div>
             </dl>
-            <p className="mt-4 whitespace-pre-line rounded-2xl bg-surface-2/60 p-4 text-sm leading-6">{q.message}</p>
+            <p className="mt-4 whitespace-pre-line rounded-2xl bg-soft p-4 text-sm leading-6">{q.message}</p>
             {lead && <Link href={`/admin/leads/${lead.id}`} className="mt-4 inline-block text-sm font-semibold text-accent">Open lead timeline →</Link>}
           </section>
           <section className="card p-6">

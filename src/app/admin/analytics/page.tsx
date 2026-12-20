@@ -78,7 +78,7 @@ export default async function AnalyticsPage({ searchParams }: { searchParams: Pr
         </section>
         <section className="card p-6">
           <h2 className="font-semibold">Traffic sources & lead stages</h2>
-          <dl className="mt-4 grid grid-cols-2 gap-2 text-sm">{Object.entries(o.by_source).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([s, n]) => <div key={s} className="flex justify-between rounded-lg bg-surface-2/60 px-3 py-2"><dt className="truncate">{s}</dt><dd className="font-semibold">{n}</dd></div>)}</dl>
+          <dl className="mt-4 grid grid-cols-2 gap-2 text-sm">{Object.entries(o.by_source).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([s, n]) => <div key={s} className="flex justify-between rounded-lg bg-soft px-3 py-2"><dt className="truncate">{s}</dt><dd className="font-semibold">{n}</dd></div>)}</dl>
           <div className="mt-4 flex flex-wrap gap-2">{Object.entries(o.leads.by_status).map(([s, n]) => <Badge key={s}>{s}: {n}</Badge>)}</div>
         </section>
       </div>
