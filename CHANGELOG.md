@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.3.0] — 2026-12-20 — Redesign visual gaya qontak (branch `claude/nexora-visual-redesign`, belum dideploy)
+- Tema terang dominan: latar utama putih `#FFFFFF`; seksi selang-seling memakai token `soft` (`#F7F8F5`). Warna identitas tetap: Deep Forest `#102C25` (teks, header gelap, CTA), Lime `#C5F36B` (sorotan dengan teks forest), Emerald `#12704D` untuk teks aksen di atas putih.
+- Header putih lengket dengan CTA WhatsApp forest (kontras AA); toggle bahasa dan tema menerima `tone` terang.
+- Hero beranda terang dengan sorotan lime; judul halaman publik memakai sorotan yang sama. Kartu mockup tetap forest.
+- Strip bukti: jumlah produk dan kategori dari katalog, hanya tampil bila data produk terbaca.
+- FAQ beranda (`<details>`, bisa diakses tanpa JavaScript), teks dalam Bahasa Indonesia dan Inggris.
+- Harga: badge "Rekomendasi" pada paket Professional dan label "Cocok untuk" pada setiap kartu paket.
+- Utilitas `btn-primary`, `btn-lime`, `btn-ghost`, `highlight-lime`, `card` ber-bayangan lembut.
+- Tes axe pada halaman utama mengaktifkan reduced motion agar kontras dinilai pada kondisi akhir, bukan saat animasi masuk berjalan.
+- Tidak ada perubahan skema database, migrasi, konten produk, harga, atau deploy produksi.
+
 ## [1.2.0] — 2026-11-25 — Demo langsung Waroeng Suramadu ERP
 - Demo produk Waroeng Suramadu ERP kini memakai aplikasi aslinya dalam **mode demo** terpisah (`https://waroeng-suramadu-demo.vercel.app`, repo `ibnumuklis/waroeng-suramadu-erp`, `build_demo.js`): tanpa Firebase, database di memori browser, data contoh fiktif, ekspor dimatikan. Aplikasi produksi dan Firestore tidak tersentuh.
 - Sesi demo NEXORA (mode iframe): timer server, watermark dan batas tidak-aktif tetap berlaku; aplikasi demo mengirim sinyal aktivitas `postMessage` (divalidasi asal) agar sesi tidak terputus saat dipakai.
